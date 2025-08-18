@@ -669,6 +669,7 @@ button {
 @media screen and (min-width: 768px) {
     .our-work-list {
         flex-direction: row;
+        flex-wrap: wrap;
         gap: 48px 24px;
     }
 }
@@ -717,6 +718,12 @@ button {
     margin-bottom: 8px; 
 }
 
+@media screen and (min-width: 768px) {
+    .list-title {
+        text-align: start;
+    }
+ }
+
 @media screen and (min-width: 1156px) {
     .list-title {
         font-weight: 500;
@@ -727,11 +734,16 @@ button {
 }
 
 .our-work-text {
-    font-weight: 400;
+    font-weight: 500;
     font-size: 16px;
+
+    /* line-height: 24px; */
     line-height: 1.5;
     letter-spacing: 0.02em;
+    color: #434455;
 }
+
+
 
 
 
