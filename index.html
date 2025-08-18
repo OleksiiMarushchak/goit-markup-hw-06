@@ -3,6 +3,7 @@
   <head>
     <meta charset="UTF-8" />
     <title>GOIT-MARKUP-HW-01</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
@@ -17,7 +18,7 @@
       crossorigin="anonymous"
       referrerpolicy="no-referrer"
     />
-    <link rel="stylesheet" href="./css/styles.css" />
+    <link rel="stylesheet" href="./css/new-styles.css" />
   </head>
 
   <body>
@@ -54,12 +55,107 @@
             </li>
           </ul>
         </address>
+        <button class="burger-btn" type="button">
+          <svg class="burger-icon" width="24" height="24">
+            <use href="./images/icons.svg#icon-burger"></use>
+          </svg>
+        </button>
+      </div>
+      <div class="mobile-menu">
+        <div class="container mobile-menu-container">
+          <button class="mobile-menu-close">close</button>
+          <nav class="mobile-menu-nav">
+            <ul class="mobile-nav-list">
+              <li class="mobile-nav-item">
+                <a href="./index.html" class="mobile-nav-link current"
+                  >Studio</a
+                >
+              </li>
+              <li class="mobile-nav-item">
+                <a href="#" class="mobile-nav-link">Portfolio</a>
+              </li>
+              <li class="mobile-nav-item">
+                <a href="#" class="mobile-nav-link">Contacts</a>
+              </li>
+            </ul>
+          </nav>
+          <address class="mobile-menu-contacts">
+            <ul class="mobile-contacts-list">
+              <li class="mobile-contacts-item">
+                <a href="mailto:info@devstudio.com" class="mobile-contacts-link"
+                  >info@devstudio.com</a
+                >
+              </li>
+              <li class="contacts-item">
+                <a href="tel:+110001111111" class="mobile-contacts-link"
+                  >+11 (000) 111-11-11</a
+                >
+              </li>
+            </ul>
+          </address>
+          <ul class="social-link-list footer-social-link-list">
+            <li class="social-link-item">
+              <a class="elipse footer-elipse" href="">
+                <svg
+                  class="social-link-icon footer-social-icon"
+                  width="24"
+                  height="24"
+                >
+                  <use
+                    class="icon-svg"
+                    href="./images/icons.svg#icon-instagram"
+                  ></use></svg
+              ></a>
+            </li>
+
+            <li class="social-link-item">
+              <a class="elipse footer-elipse" href="">
+                <svg
+                  class="social-link-icon footer-social-icon"
+                  width="24"
+                  height="24"
+                >
+                  <use
+                    class="icon-svg"
+                    href="./images/icons.svg#icon-twitter"
+                  ></use></svg
+              ></a>
+            </li>
+            <li class="social-link-item">
+              <a class="elipse footer-elipse" href="">
+                <svg
+                  class="social-link-icon footer-social-icon"
+                  width="24"
+                  height="24"
+                >
+                  <use
+                    class="icon-svg"
+                    href="./images/icons.svg#icon-facebook"
+                  ></use></svg
+              ></a>
+            </li>
+
+            <li class="social-link-item">
+              <a class="elipse footer-elipse" href="">
+                <svg
+                  class="social-link-icon footer-social-icon"
+                  width="24"
+                  height="24"
+                >
+                  <use
+                    class="icon-svg"
+                    href="./images/icons.svg#icon-linkedin"
+                  ></use></svg
+              ></a>
+            </li>
+          </ul>
+        </div>
       </div>
     </header>
 
     <main>
       <!--hero image-->
-      <section class="page-hero">
+      <section class="page-hero hidden">
         <div class="container hero-container">
           <h1 class="hero-title">Effective Solutions for Your Business</h1>
 
@@ -68,7 +164,7 @@
       </section>
 
       <!--Section2-->
-      <section class="our-work">
+      <section class="our-work hidden">
         <div class="container our-work-container">
           <h2 class="our-work-title visually-hidden">Our Work</h2>
           <ul class="our-work-list">
@@ -125,7 +221,7 @@
       </section>
 
       <!--Section3-->
-      <section class="our-team">
+      <section class="our-team hidden">
         <div class="container our-team-container">
           <h2 class="our-team-title">Our Team</h2>
           <ul class="team-list">
@@ -322,7 +418,7 @@
       </section>
 
       <!--Section4-->
-      <section class="section-portfolio">
+      <section class="section-portfolio hidden">
         <div class="container portfolio-container">
           <h2 class="portfolio-title">Our Portfolio</h2>
           <ul class="portfolio-list">
@@ -445,7 +541,7 @@
         </div>
       </section>
     </main>
-    <footer class="page-footer">
+    <footer class="page-footer hidden">
       <div class="container footer-container">
         <div class="footer-text">
           <a href="./index.html" class="logo footer-logo"
@@ -536,7 +632,7 @@
         </div>
       </div>
     </footer>
-    <div class="modal-overlay">
+    <div class="modal-overlay is-open">
       <div class="modal">
         <button type="button" class="modal-close">
           <svg class="modal-close-icon" width="8" height="8">
