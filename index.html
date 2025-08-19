@@ -63,7 +63,11 @@
       </div>
       <div class="mobile-menu">
         <div class="container mobile-menu-container">
-          <button class="mobile-menu-close">close</button>
+          <button type="button" class="modal-close mobile-menu-close">
+            <svg class="modal-close-icon" width="8" height="8">
+              <use href="./images/icons.svg#icon-cross"></use>
+            </svg>
+          </button>
           <nav class="mobile-menu-nav">
             <ul class="mobile-nav-list">
               <li class="mobile-nav-item">
@@ -93,7 +97,7 @@
               </li>
             </ul>
           </address>
-          <ul class="social-link-list footer-social-link-list">
+          <ul class="social-link-list mobile-social-link-list">
             <li class="social-link-item">
               <a class="elipse footer-elipse" href="">
                 <svg
@@ -226,7 +230,15 @@
           <h2 class="our-team-title">Our Team</h2>
           <ul class="team-list">
             <li class="team-item">
-              <img src="./images/img3.jpg" alt="Mark Guerrero" width="264" />
+              <img
+                srcset="
+                  ./images/team/1x/mark-guerrero-1x.jpg 1x,
+                  ./images/team/2x/mark-guerrero-2x.jpg 2x
+                "
+                src="./images/team/1x/mark-guerrero-1x.jpg"
+                alt="Mark Guerrero"
+                width="264"
+              />
               <div class="team-contant-container">
                 <h3 class="team-title">Mark Guerrero</h3>
                 <p class="team-text">Product Designer</p>
@@ -273,7 +285,15 @@
               </div>
             </li>
             <li class="team-item">
-              <img src="./images/img2.jpg" alt="Tom Ford" width="264" />
+              <img
+                srcset="
+                  ./images/team/1x/tom-ford-1x.jpg 1x,
+                  ./images/team/2x/tom-ford-2x.jpg 2x
+                "
+                src="./images/team/1x/tom-ford-1x.jpg"
+                alt="Tom Ford"
+                width="264"
+              />
               <div class="team-contant-container">
                 <h3 class="team-title">Tom Ford</h3>
                 <p class="team-text">Frontend Developer</p>
@@ -320,7 +340,15 @@
               </div>
             </li>
             <li class="team-item">
-              <img src="./images/img1.jpg" alt="Camila Garcia" width="264" />
+              <img
+                srcset="
+                  ./images/team/1x/camila-garcia-1x.jpg 1x,
+                  ./images/team/2x/camila-garcia-2x.jpg 2x
+                "
+                src="./images/team/1x/camila-garcia-1x.jpg"
+                alt="Camila Garcia"
+                width="264"
+              />
               <div class="team-contant-container">
                 <h3 class="team-title">Camila Garcia</h3>
                 <p class="team-text">Marketing</p>
@@ -367,7 +395,15 @@
               </div>
             </li>
             <li class="team-item">
-              <img src="./images/img.jpg" alt="Daniel Wilson" width="264" />
+              <img
+                srcset="
+                  ./images/team/1x/daniel-wilson-1x.jpg 1x,
+                  ./images/team/2x/daniel-wilson-2x.jpg 2x
+                "
+                src="./images/team/1x/daniel-wilson-1x.jpg"
+                alt="Daniel Wilson"
+                width="264"
+              />
               <div class="team-contant-container">
                 <h3 class="team-title">Daniel Wilson</h3>
                 <p class="team-text">UI Designer</p>
@@ -425,7 +461,11 @@
             <li class="portfolio-item">
               <div class="portfolio-image-container">
                 <img
-                  src="./images/banking-app.jpg"
+                  srcset="
+                    ./images/portfolio/1x/banking-app-1x.jpg 1x,
+                    ./images/portfolio/2x/banking-app-2x.jpg 2x
+                  "
+                  src="./images/portfolio/1x/banking-app-1x.jpg"
                   width="360"
                   alt="Banking App"
                   class="portfolio-image"
@@ -444,7 +484,11 @@
             <li class="portfolio-item">
               <div class="portfolio-image-container">
                 <img
-                  src="./images/cashless-payment.jpg"
+                  srcset="
+                    ./images/portfolio/1x/cashless-payment-1x.jpg 1x,
+                    ./images/portfolio/2x/cashless-payment-2x.jpg 2x
+                  "
+                  src="./images/portfolio/1x/cashless-payment-1x.jpg"
                   alt="Cashless Payment"
                   width="360"
                   class="portfolio-image"
@@ -463,7 +507,11 @@
             <li class="portfolio-item">
               <div class="portfolio-image-container">
                 <img
-                  src="./images/meditation-app.jpg"
+                  srcset="
+                    ./images/portfolio/1x/meditation-app-1x.jpg 1x,
+                    ./images/portfolio/2x/meditation-app-2x.jpg 2x
+                  "
+                  src="./images/portfolio/1x/meditation-app-1x.jpg"
                   alt="Meditation App"
                   width="360"
                   class="portfolio-image"
@@ -483,8 +531,13 @@
             <li class="portfolio-item">
               <div class="portfolio-image-container">
                 <img
-                  src="./images/taxi-service.jpg"
-                  alt="Taxi Service"
+                  srcset="
+                    ./images/portfolio/1x/taxi-service-1x.jpg 1x,
+                    ./images/portfolio/2x/taxi-service-2x.jpg 2x
+                  "
+                  src="./images/portfolio/1x/taxi-service-1x.jpg"
+                  alt="Taxi
+                Service"
                   width="360"
                   class="portfolio-image"
                 />
@@ -502,7 +555,11 @@
             <li class="portfolio-item">
               <div class="portfolio-image-container">
                 <img
-                  src="./images/screen-illustrations.jpg"
+                  srcset="
+                    ./images/portfolio/1x/screen-illustrations-1x.jpg 1x,
+                    ./images/portfolio/2x/screen-illustrations-2x.jpg 2x
+                  "
+                  src="./images/portfolio/1x/screen-illustrations-1x.jpg"
                   alt="Screen Illustrations"
                   width="360"
                   class="portfolio-image"
@@ -521,7 +578,11 @@
             <li class="portfolio-item">
               <div class="portfolio-image-container">
                 <img
-                  src="./images/online-courses.jpg"
+                  srcset="
+                    ./images/portfolio/1x/online-courses-1x.jpg 1x,
+                    ./images/portfolio/2x/online-courses-2x.jpg 2x
+                  "
+                  src="./images/portfolio/1x/online-courses-1x.jpg"
                   alt="Online Courses"
                   width="360"
                   class="portfolio-image"
